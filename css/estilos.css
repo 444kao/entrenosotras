@@ -1,0 +1,143 @@
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100%;
+  font-family: 'Inter', sans-serif;
+  color: white;
+  overflow-x: hidden;
+  background: #050505;
+  position: relative;
+}
+
+body.has-bg::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url('../img/mejora_su_calidad_2K_202605081350.jpeg');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #050505;
+  z-index: -2;
+}
+
+body.has-bg::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.58);
+  z-index: -1;
+}
+
+.title-font {
+  font-family: 'Great Vibes', cursive;
+}
+
+.glass {
+  background: rgba(255, 0, 0, 0.06);
+  border: 1px solid rgba(255, 0, 0, 0.18);
+  backdrop-filter: blur(18px);
+}
+
+.neon {
+  box-shadow:
+    0 0 10px rgba(255, 0, 0, .3),
+    0 0 20px rgba(255, 0, 0, .2);
+}
+
+.card-hover,
+.story-card {
+  transition: .4s;
+}
+
+.card-hover:hover,
+.story-card:hover {
+  transform: translateY(-5px);
+  border-color: #ff2b2b;
+  box-shadow: 0 0 25px rgba(255, 0, 0, .22);
+}
+
+.scrollbar::-webkit-scrollbar,
+textarea::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar::-webkit-scrollbar-thumb,
+textarea::-webkit-scrollbar-thumb {
+  background: #ff0000;
+  border-radius: 10px;
+}
+
+.category-btn,
+.filter-btn {
+  background: black;
+  border: 1px solid rgba(255, 0, 0, .22);
+  text-align: center;
+  cursor: pointer;
+  transition: .3s;
+  color: #d1d5db;
+  font-weight: 500;
+}
+
+.category-btn {
+  min-height: 88px;
+  padding: 18px 14px;
+  border-radius: 24px;
+  display: grid;
+  place-items: center;
+}
+
+.category-btn:hover,
+.filter-btn:hover {
+  border-color: #ff0000;
+  background: rgba(255, 0, 0, .08);
+  transform: translateY(-2px);
+}
+
+input[type="radio"]:checked + .category-btn,
+.filter-btn.active {
+  background: #b30000;
+  border-color: #ff4d4d;
+  color: white;
+  box-shadow:
+    0 0 15px rgba(255, 0, 0, .3),
+    0 0 30px rgba(255, 0, 0, .15);
+}
+
+.filter-btn {
+  padding: 12px 18px;
+  border-radius: 999px;
+}
+
+.nav-link {
+  transition: .3s;
+}
+
+.nav-link:hover {
+  color: #ef4444;
+}
+
+@media (max-width: 767px) {
+  body.has-bg::before {
+    background-size: contain;
+    background-position: top center;
+  }
+
+  .glass {
+    backdrop-filter: blur(14px);
+  }
+
+  .category-btn {
+    min-height: 76px;
+    padding: 14px 10px;
+    border-radius: 18px;
+    font-size: 14px;
+  }
+
+  .filter-btn {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+}

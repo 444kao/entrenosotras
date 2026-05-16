@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compartir Historia | Entre Nosotras</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/png" href="./img/mascara-de-carnaval-floral-para-mujer.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/estilos.css">
+</head>
+
+<body class="scrollbar">
+  <nav class="fixed top-0 w-full z-50 bg-black/75 backdrop-blur-xl border-b border-red-950">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 py-4 flex justify-between items-center gap-4">
+      <a href="./index.html">
+        <h1 class="text-2xl md:text-3xl font-black">
+          ENTRE <span class="text-red-500">NOSOTRAS</span>
+        </h1>
+        <p class="hidden sm:block text-xs uppercase tracking-[0.3em] text-gray-500">
+          Cuenta · Sana · Aprende
+        </p>
+      </a>
+
+      <a href="./index.html" class="border border-red-700 hover:bg-red-600 transition px-4 md:px-6 py-3 rounded-full text-sm md:text-base">
+        Volver al inicio
+      </a>
+    </div>
+  </nav>
+
+  <section class="pt-36 md:pt-44 pb-16 md:pb-24">
+    <div class="max-w-4xl mx-auto px-4 md:px-6 text-center">
+      <p class="uppercase tracking-[0.3em] md:tracking-[0.4em] text-red-500 text-xs md:text-sm mb-6">
+        Publicación anónima
+      </p>
+
+      <h1 class="text-4xl sm:text-5xl md:text-7xl font-black leading-tight mb-8">
+        Tu historia
+        <span class="title-font text-red-500 font-normal">puede cambiar</span>
+        la de otra chica.
+      </h1>
+
+      <p class="text-lg md:text-xl text-gray-300 leading-relaxed max-w-2xl mx-auto">
+        Comparte tu experiencia de forma anónima.
+        Al final de cada historia deberás dejar una moraleja
+        o consejo que pueda ayudar a otras mujeres.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-12 md:py-20">
+    <div class="max-w-4xl mx-auto px-4 md:px-6">
+      <div class="glass rounded-[2rem] md:rounded-[3rem] p-6 md:p-14 neon">
+        <div class="mb-12">
+          <h2 class="text-4xl md:text-5xl font-black mb-4">Compartir historia</h2>
+          <p class="text-gray-400 text-lg">
+            Máximo permitido:
+            <span class="text-red-500 font-bold">3.000 palabras</span>
+          </p>
+        </div>
+
+        <form id="storyForm" class="space-y-10">
+          <div>
+            <label for="title" class="block text-lg mb-4 font-semibold">Título de tu historia</label>
+            <input
+              type="text"
+              id="title"
+              maxlength="120"
+              placeholder="Ej: Aprendí demasiado tarde a poner límites"
+              class="w-full bg-black border border-red-900 rounded-3xl px-5 md:px-6 py-5 outline-none focus:border-red-500 transition"
+              required
+            />
+
+            <p class="text-sm text-gray-500 mt-3">
+              Haz que otras chicas quieran leer tu experiencia.
+            </p>
+          </div>
+
+          <div>
+            <label class="block text-lg mb-5 font-semibold">Selecciona una categoría</label>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+              <label>
+                <input type="radio" name="categoria" value="relaciones-toxicas" hidden required>
+                <div class="category-btn">❤️ Relaciones tóxicas</div>
+              </label>
+
+              <label>
+                <input type="radio" name="categoria" value="red-flags" hidden>
+                <div class="category-btn">🚩 Red flags</div>
+              </label>
+
+              <label>
+                <input type="radio" name="categoria" value="situationships" hidden>
+                <div class="category-btn">💔 Situationships</div>
+              </label>
+
+              <label>
+                <input type="radio" name="categoria" value="dating-apps" hidden>
+                <div class="category-btn">📱 Dating apps</div>
+              </label>
+
+              <label>
+                <input type="radio" name="categoria" value="sexo" hidden>
+                <div class="category-btn">🔥 Sexo</div>
+              </label>
+
+              <label>
+                <input type="radio" name="categoria" value="primera-vez" hidden>
+                <div class="category-btn">✨ Primera vez</div>
+              </label>
+
+              <label>
+                <input type="radio" name="categoria" value="autoestima" hidden>
+                <div class="category-btn">🌹 Autoestima</div>
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap justify-between items-center gap-3 mb-4">
+              <label for="story" class="text-lg font-semibold">Tu historia</label>
+              <span id="wordCounter" class="text-red-400 font-medium">0 / 3000 palabras</span>
+            </div>
+
+            <textarea
+              id="story"
+              rows="14"
+              placeholder="Cuéntanos qué pasó, cómo te sentiste, qué aprendiste..."
+              class="w-full bg-black border border-red-900 rounded-3xl px-5 md:px-6 py-5 outline-none focus:border-red-500 transition resize-none"
+              required
+            ></textarea>
+
+            <div class="mt-4 text-sm text-gray-500 leading-relaxed">
+              Puedes hablar sobre relaciones, citas, autoestima, red flags,
+              sexo, dating apps, rupturas, aprendizajes o cualquier experiencia emocional.
+            </div>
+          </div>
+
+          <div>
+            <label for="moraleja" class="block text-lg mb-4 font-semibold">Moraleja o consejo final</label>
+            <textarea
+              id="moraleja"
+              rows="4"
+              maxlength="300"
+              placeholder="Ej: Nunca ignores cómo alguien te hace sentir."
+              class="w-full bg-black border border-red-900 rounded-3xl px-5 md:px-6 py-5 outline-none focus:border-red-500 transition resize-none"
+              required
+            ></textarea>
+
+            <p class="text-sm text-gray-500 mt-3">
+              Tu aprendizaje puede ayudar a otra chica.
+            </p>
+          </div>
+
+          <div class="glass rounded-3xl p-6">
+            <label class="flex items-start gap-4 cursor-pointer">
+              <input type="checkbox" required class="mt-1 accent-red-600 w-5 h-5 shrink-0" />
+              <span class="text-gray-300 leading-relaxed">
+                Confirmo que esta publicación no contiene datos privados, amenazas,
+                insultos ni contenido ofensivo hacia otras personas.
+              </span>
+            </label>
+          </div>
+
+          <button type="submit" class="w-full bg-red-600 hover:bg-red-700 transition py-5 rounded-full text-lg md:text-xl font-bold neon">
+            Publicar historia anónima
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-red-950 py-10">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div>
+        <h3 class="text-3xl font-black">ENTRE <span class="text-red-500">NOSOTRAS</span></h3>
+        <p class="text-gray-500 mt-2">Un espacio seguro para compartir.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./js/supbase/app.js"></script>
+
+  <script src="./js/publicar/app.js"></script>
+</body>
+</html>
